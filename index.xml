@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
-<index version="1" name="Frank Acklin Scripts" commit="b75d68cf874e659aa55735665d43f3cd01c8e737">
+<index version="1" name="Frank Acklin Scripts" commit="b3dbab4aa5f0a08ad1ad2267e7926bc856b3eb72">
   <category name="RAPID">
     <reapack name="RAPID.lua" type="script" desc="RAPID - Recording Auto-Placement &amp; Intelligent Dynamics">
       <version name="2.4" author="Frank Acklin" time="2026-02-03T17:42:24Z">
@@ -1814,6 +1814,25 @@ Bug fixes:
         <source platform="linux64" file="reaper_rea-sixty.so">https://github.com/acklin83/Rea-Sixty/releases/download/v0.9.5/reaper_rea-sixty.so</source>
         <source platform="linux64" file="libusb-1.0.so.0">https://github.com/acklin83/Rea-Sixty/releases/download/v0.9.5/libusb-1.0.so.0</source>
         <source platform="linux64" file="libhidapi-hidraw.so.0">https://github.com/acklin83/Rea-Sixty/releases/download/v0.9.5/libhidapi-hidraw.so.0</source>
+      </version>
+      <version name="0.9.6" author="Frank Acklin" time="2026-12-04T15:23:40Z">
+        <changelog><![CDATA[- Codename: Eight Mile High Club
+- Eight jog modes of your own on the UF1 instead of four, and OBS Mode no longer takes REAPER down on the Mac when it reconnects after a project load.
+- Your own jog modes on the UF1: User 5 to User 8 join User 1 to User 4, hidden until ticked under Settings, Bindings, UF1, JOG WHEEL, each with its own nav cross keys and fader menu. Four more actions: UF1 Jog Mode: User 5 to User 8. Bindings and the mode order from v0.9.5 load as they were.
+- OBS Mode and DynaMount, macOS: REAPER could quit without a message when OBS Mode reconnected to OBS after a project was loaded. Both now wait on the network in a way without the limit macOS had for the old one.
+- UC1 and ORC: ORC 1.8.3 drives the UC1 as a channel strip for TotalMix. When ORC has the UC1, Rea-Sixty opens it only after ORC hands it over, as with the UF1 and the UF8.]]></changelog>
+        <source platform="darwin-arm64" file="reaper_rea-sixty.dylib">https://github.com/acklin83/Rea-Sixty/releases/download/v0.9.6/reaper_rea-sixty.dylib</source>
+        <source platform="darwin-arm64" file="libusb-1.0.0.dylib">https://github.com/acklin83/Rea-Sixty/releases/download/v0.9.6/libusb-1.0.0.dylib</source>
+        <source platform="darwin-arm64" file="libhidapi.0.dylib">https://github.com/acklin83/Rea-Sixty/releases/download/v0.9.6/libhidapi.0.dylib</source>
+        <source platform="darwin64" file="reaper_rea-sixty-x86_64.dylib">https://github.com/acklin83/Rea-Sixty/releases/download/v0.9.6/reaper_rea-sixty-x86_64.dylib</source>
+        <source platform="darwin64" file="libusb-1.0.0-x86_64.dylib">https://github.com/acklin83/Rea-Sixty/releases/download/v0.9.6/libusb-1.0.0-x86_64.dylib</source>
+        <source platform="darwin64" file="libhidapi.0-x86_64.dylib">https://github.com/acklin83/Rea-Sixty/releases/download/v0.9.6/libhidapi.0-x86_64.dylib</source>
+        <source platform="win64" file="reaper_rea-sixty.dll">https://github.com/acklin83/Rea-Sixty/releases/download/v0.9.6/reaper_rea-sixty.dll</source>
+        <source platform="win64" file="libusb-1.0.dll">https://github.com/acklin83/Rea-Sixty/releases/download/v0.9.6/libusb-1.0.dll</source>
+        <source platform="win64" file="hidapi.dll">https://github.com/acklin83/Rea-Sixty/releases/download/v0.9.6/hidapi.dll</source>
+        <source platform="linux64" file="reaper_rea-sixty.so">https://github.com/acklin83/Rea-Sixty/releases/download/v0.9.6/reaper_rea-sixty.so</source>
+        <source platform="linux64" file="libusb-1.0.so.0">https://github.com/acklin83/Rea-Sixty/releases/download/v0.9.6/libusb-1.0.so.0</source>
+        <source platform="linux64" file="libhidapi-hidraw.so.0">https://github.com/acklin83/Rea-Sixty/releases/download/v0.9.6/libhidapi-hidraw.so.0</source>
       </version>
     </reapack>
   </category>
