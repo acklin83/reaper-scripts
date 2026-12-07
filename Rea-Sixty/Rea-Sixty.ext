@@ -1,12 +1,10 @@
 @description Rea-Sixty
 @author Frank Acklin
-@version 0.9.6
+@version 0.9.7
 @changelog
-  - Codename: Eight Mile High Club
-  - Eight jog modes of your own on the UF1 instead of four, and OBS Mode no longer takes REAPER down on the Mac when it reconnects after a project load.
-  - Your own jog modes on the UF1: User 5 to User 8 join User 1 to User 4, hidden until ticked under Settings, Bindings, UF1, JOG WHEEL, each with its own nav cross keys and fader menu. Four more actions: UF1 Jog Mode: User 5 to User 8. Bindings and the mode order from v0.9.5 load as they were.
-  - OBS Mode and DynaMount, macOS: REAPER could quit without a message when OBS Mode reconnected to OBS after a project was loaded. Both now wait on the network in a way without the limit macOS had for the old one.
-  - UC1 and ORC: ORC 1.8.3 drives the UC1 as a channel strip for TotalMix. When ORC has the UC1, Rea-Sixty opens it only after ORC hands it over, as with the UF1 and the UF8.
+  - Codename: The Faithful Eight
+  - In UF8 Plug-in Mode the V-Pots now drive the parameters mapped on V-Pot banks 7 and 8.
+  - UF8 Plug-in Mode, V-Pot banks 7 and 8: the strip showed the parameter mapped on bank 7 or 8, but turning or pushing the V-Pot went to bank 6. Turn and push now follow the bank picked with the soft keys, on all eight banks.
 @provides
   [darwin-arm64] reaper_rea-sixty.dylib https://github.com/acklin83/Rea-Sixty/releases/download/v$version/$path
   [darwin-arm64] libusb-1.0.0.dylib https://github.com/acklin83/Rea-Sixty/releases/download/v$version/$path
