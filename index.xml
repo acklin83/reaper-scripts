@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
-<index version="1" name="Frank Acklin Scripts" commit="153689eb1b57fc05eb26cc5260e9e58dddf31dbf">
+<index version="1" name="Frank Acklin Scripts" commit="32d15d7de60d276cd9ea335623ef3200f97be11a">
   <category name="RAPID">
     <reapack name="RAPID.lua" type="script" desc="RAPID - Recording Auto-Placement &amp; Intelligent Dynamics">
       <version name="2.4" author="Frank Acklin" time="2026-02-03T17:42:24Z">
@@ -1876,6 +1876,28 @@ Bug fixes:
         <source platform="linux64" file="reaper_rea-sixty.so">https://github.com/acklin83/Rea-Sixty/releases/download/v0.9.8/reaper_rea-sixty.so</source>
         <source platform="linux64" file="libusb-1.0.so.0">https://github.com/acklin83/Rea-Sixty/releases/download/v0.9.8/libusb-1.0.so.0</source>
         <source platform="linux64" file="libhidapi-hidraw.so.0">https://github.com/acklin83/Rea-Sixty/releases/download/v0.9.8/libhidapi-hidraw.so.0</source>
+      </version>
+      <version name="0.9.9" author="Frank Acklin" time="2026-12-10T13:10:18Z">
+        <changelog><![CDATA[- Codename: It really tied the groups together
+- Parameter Groups move only the tracks in the group, and the surfaces move grouped tracks again.
+- An edit reaches only the tracks that share an active group with the edited track. Before, a plug-in on a track outside every group moved the grouped tracks along with it, and two active groups moved each other. The same goes for mute and solo.
+- The surfaces move grouped tracks again. Each write to a group member came back from REAPER and was sent on to the group again, back and forth. While that went on, a parameter on a grouped track could be moved with the mouse but not from the surfaces.
+- Only the instance under the Instance cursor runs with the group. A second strip on the same track, for example a 4K B under the 4K E, changes only itself and no longer takes the group over.
+- Different SSL strips in one group show the same value. A 4K E and a 4K B both go from 0 to 15 dB HF gain, along different curves, so 9.1 dB on one used to read 8.5 dB on the other. A member now takes the value the edited strip shows. A value beyond a member's range lands on its nearest end. A control whose display starts with no number, such as an In/Out switch, still travels by position. The same plug-in on every track works as before.
+- Track selection follows parameter change now also works on grouped tracks: the edited track gets selected, the group members do not.
+- Multi-Select acts as temporary Parameter Group works together with active groups. With two or more tracks selected, an edit on one of them reaches the other selected tracks as well as the tracks of its active groups. Before, the selection only counted while no group was active.]]></changelog>
+        <source platform="darwin-arm64" file="reaper_rea-sixty.dylib">https://github.com/acklin83/Rea-Sixty/releases/download/v0.9.9/reaper_rea-sixty.dylib</source>
+        <source platform="darwin-arm64" file="libusb-1.0.0.dylib">https://github.com/acklin83/Rea-Sixty/releases/download/v0.9.9/libusb-1.0.0.dylib</source>
+        <source platform="darwin-arm64" file="libhidapi.0.dylib">https://github.com/acklin83/Rea-Sixty/releases/download/v0.9.9/libhidapi.0.dylib</source>
+        <source platform="darwin64" file="reaper_rea-sixty-x86_64.dylib">https://github.com/acklin83/Rea-Sixty/releases/download/v0.9.9/reaper_rea-sixty-x86_64.dylib</source>
+        <source platform="darwin64" file="libusb-1.0.0-x86_64.dylib">https://github.com/acklin83/Rea-Sixty/releases/download/v0.9.9/libusb-1.0.0-x86_64.dylib</source>
+        <source platform="darwin64" file="libhidapi.0-x86_64.dylib">https://github.com/acklin83/Rea-Sixty/releases/download/v0.9.9/libhidapi.0-x86_64.dylib</source>
+        <source platform="win64" file="reaper_rea-sixty.dll">https://github.com/acklin83/Rea-Sixty/releases/download/v0.9.9/reaper_rea-sixty.dll</source>
+        <source platform="win64" file="libusb-1.0.dll">https://github.com/acklin83/Rea-Sixty/releases/download/v0.9.9/libusb-1.0.dll</source>
+        <source platform="win64" file="hidapi.dll">https://github.com/acklin83/Rea-Sixty/releases/download/v0.9.9/hidapi.dll</source>
+        <source platform="linux64" file="reaper_rea-sixty.so">https://github.com/acklin83/Rea-Sixty/releases/download/v0.9.9/reaper_rea-sixty.so</source>
+        <source platform="linux64" file="libusb-1.0.so.0">https://github.com/acklin83/Rea-Sixty/releases/download/v0.9.9/libusb-1.0.so.0</source>
+        <source platform="linux64" file="libhidapi-hidraw.so.0">https://github.com/acklin83/Rea-Sixty/releases/download/v0.9.9/libhidapi-hidraw.so.0</source>
       </version>
     </reapack>
   </category>
