@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
-<index version="1" name="Frank Acklin Scripts" commit="32d15d7de60d276cd9ea335623ef3200f97be11a">
+<index version="1" name="Frank Acklin Scripts" commit="fa290004d6b21559dc89f7ec4d9b2753f2d4471d">
   <category name="RAPID">
     <reapack name="RAPID.lua" type="script" desc="RAPID - Recording Auto-Placement &amp; Intelligent Dynamics">
       <version name="2.4" author="Frank Acklin" time="2026-02-03T17:42:24Z">
@@ -1898,6 +1898,41 @@ Bug fixes:
         <source platform="linux64" file="reaper_rea-sixty.so">https://github.com/acklin83/Rea-Sixty/releases/download/v0.9.9/reaper_rea-sixty.so</source>
         <source platform="linux64" file="libusb-1.0.so.0">https://github.com/acklin83/Rea-Sixty/releases/download/v0.9.9/libusb-1.0.so.0</source>
         <source platform="linux64" file="libhidapi-hidraw.so.0">https://github.com/acklin83/Rea-Sixty/releases/download/v0.9.9/libhidapi-hidraw.so.0</source>
+      </version>
+      <version name="0.10.0" author="Frank Acklin" time="2026-12-14T18:24:50Z">
+        <changelog><![CDATA[- Codename: Swap Fiction
+- Mapped controls and keys swap by dragging, the UF1 Sends view follows REAPER's mixer order, and two new actions: Polarity and Ripple.
+- The sends come in REAPER's mixer order from REAPER 7.77 on: hardware outputs, moved sends, empty places and two sends to the same track sit where the mixer shows them. Before, the order was rebuilt from rules, and two sends to the same track could land in the wrong place.
+- Receives follow the routing window, without gaps. A receive used to take the place its send has on the other track, so it could land on the third page behind empty places. The same goes for the UF8 receive views.
+- The ◄ ► arrows work. Without FLIP they page the groups of four back and forth. With FLIP they pick which of the four sends the fader takes, wrapping round at the ends, and that send gets a `>` before its name.
+- Pre-receive (REAPER 7.78 and later) is in the send-mode cycle after PRE FX, as `PRE RECV`. Hardware outputs skip it.
+- A colour per send mode on the soft-key: POST dim white, PRE FADER yellow, PRE FX orange, PRE RECV blue, muted red.
+- DAW view: Shift + turn pans the V-Pot's track, Shift + push centres it, and the value line shows the pan while Shift is down. With Touch automation it writes like the pot above the fader.
+- Plugin view: Shift gives Fine on the four V-Pots when *Shift activates Fine mode* is on. FINE CTRL shows ON while Shift is held.
+- The page counter reads 10/16 and so on. Pages above 9 used to show as 9.
+- Parameter names follow the plug-in, not its place in the chain. After deleting the first plug-in the UF1 kept showing its names. When a different kind of strip comes first after a delete, the layout is set up again.
+- A track without plug-ins shows no placeholders on the soft-keys.
+- A mapped control drags onto another of its kind and the two swap, everything included: knob onto knob and button onto button on the UC1, V-Pot onto V-Pot on the UF8, V-Pot onto V-Pot and soft-key onto soft-key on the UF1. Hold Cmd (Alt on Windows and Linux) to copy instead. Rest the drag on a page, bank or layer button for a moment and it opens there.
+- An already mapped parameter still drags from the list onto a second control, for example Dry/Wet on every UF1 page. It is shown dim and a click does not bind it.
+- Step colours on UF1 soft-keys: a parameter with steps gets one colour per step, up to eight, and the key shows the colour of the step it is on.
+- A key drags onto another key of its family and the two swap, with Cmd (Alt) to copy. UF8: the automation row and the SEND / PLUGIN grid. UC1: the two encoder rotations, and 360, MAGNIFY and Encoder 2 push. UF1: the secondary row, the transport, the two foot-switches and the nav cross.
+- Clear whole key, Clear bank, Reset layer and Unbind all ask first. Single clears stay quick.
+- New action Track: toggle polarity flips the selected tracks, or the focused one when none is selected. Its key lights while the focused track is inverted, which REAPER's own polarity action does not report.
+- New action Options: cycle ripple editing steps off, one track, all tracks. On a UF1 or UF8 soft-key the LED shows which: the inactive colour, the active colour, red.
+- The Modes tab reopens on the sub-tab clicked last.
+- A click in the manual's contents puts the heading at the top of the view instead of just below it.]]></changelog>
+        <source platform="darwin-arm64" file="reaper_rea-sixty.dylib">https://github.com/acklin83/Rea-Sixty/releases/download/v0.10.0/reaper_rea-sixty.dylib</source>
+        <source platform="darwin-arm64" file="libusb-1.0.0.dylib">https://github.com/acklin83/Rea-Sixty/releases/download/v0.10.0/libusb-1.0.0.dylib</source>
+        <source platform="darwin-arm64" file="libhidapi.0.dylib">https://github.com/acklin83/Rea-Sixty/releases/download/v0.10.0/libhidapi.0.dylib</source>
+        <source platform="darwin64" file="reaper_rea-sixty-x86_64.dylib">https://github.com/acklin83/Rea-Sixty/releases/download/v0.10.0/reaper_rea-sixty-x86_64.dylib</source>
+        <source platform="darwin64" file="libusb-1.0.0-x86_64.dylib">https://github.com/acklin83/Rea-Sixty/releases/download/v0.10.0/libusb-1.0.0-x86_64.dylib</source>
+        <source platform="darwin64" file="libhidapi.0-x86_64.dylib">https://github.com/acklin83/Rea-Sixty/releases/download/v0.10.0/libhidapi.0-x86_64.dylib</source>
+        <source platform="win64" file="reaper_rea-sixty.dll">https://github.com/acklin83/Rea-Sixty/releases/download/v0.10.0/reaper_rea-sixty.dll</source>
+        <source platform="win64" file="libusb-1.0.dll">https://github.com/acklin83/Rea-Sixty/releases/download/v0.10.0/libusb-1.0.dll</source>
+        <source platform="win64" file="hidapi.dll">https://github.com/acklin83/Rea-Sixty/releases/download/v0.10.0/hidapi.dll</source>
+        <source platform="linux64" file="reaper_rea-sixty.so">https://github.com/acklin83/Rea-Sixty/releases/download/v0.10.0/reaper_rea-sixty.so</source>
+        <source platform="linux64" file="libusb-1.0.so.0">https://github.com/acklin83/Rea-Sixty/releases/download/v0.10.0/libusb-1.0.so.0</source>
+        <source platform="linux64" file="libhidapi-hidraw.so.0">https://github.com/acklin83/Rea-Sixty/releases/download/v0.10.0/libhidapi-hidraw.so.0</source>
       </version>
     </reapack>
   </category>
