@@ -1,13 +1,11 @@
 @description Rea-Sixty
 @author Frank Acklin
-@version 0.10.1
+@version 0.10.2
 @changelog
-  - Codename: The Good, the Bad and the Grouped
-  - A Selection Set takes several REAPER groups, the UC1 can put CS Favourite 1 on a track without a channel strip, and deleting tracks with a UC1 connected no longer crashes REAPER.
-  - A Group slot takes several REAPER groups. The number field is now a button that opens the list of all 128 groups with a tick box each, named as in REAPER. A track in any ticked group is in the set. Sets saved with one group load as before.
-  - The bank key shows the groups of an unnamed group slot: `Grp 3+5`, or `3 Grps` when the numbers do not fit. A named set keeps its name.
-  - New setting: UC1: EQ / Dyn knob inserts CS Favourite 1 on a track without one (Settings, Favourites, off by default). With it on, turning an EQ or Dynamics knob on a track without a channel strip puts CS Favourite 1 on that track, from the track's favourite set or else Base, as one undo step. That turn only inserts, the next one edits. It goes on the track the UC1 shows, also with several tracks selected. The filter, Input and Output knobs and the Bus Comp side insert nothing, and an empty slot 1 leaves the track as it is.
-  - Deleting tracks while a UC1 is connected could crash REAPER. When the deleted track was the one on the UC1 and no other track got selected, the UC1 meter kept reading the deleted track. The UC1 now moves to the track above in every mode, before anything reads it.
+  - Codename: Flip of Faith
+  - On the UF1, FLIP in the Plugin view puts one of the page's four parameters on the fader, and FX Learn can build steps for a parameter the plug-in reports as stepless.
+  - UF1 Plugin view, FLIP: the fader takes one of the page's four parameters, the first one to start with. With FLIP on, ◄ ► pick which one (it has a `>` before its name), and 5-8 steps to the next page, wrapping round. With FLIP off, ◄ ► page and 5-8 does nothing, as before. A switch-type parameter stays off the fader, and FLIP is then the plain Pan swap. As the Extender, FLIP still takes the focused parameter and ◄ ► still page.
+  - FX Learn: a parameter the plug-in reports as stepless (a filter slope, for example) can now go into a UF1 soft-key push cycle, a UF8 V-Pot step cycle or a UC1 button cycle. With the plug-in open, pick it under + Add step, set the value in the plug-in's window and click Add current value, once per value. These steps have an x to remove them.
 @provides
   [darwin-arm64] reaper_rea-sixty.dylib https://github.com/acklin83/Rea-Sixty/releases/download/v$version/$path
   [darwin-arm64] libusb-1.0.0.dylib https://github.com/acklin83/Rea-Sixty/releases/download/v$version/$path
