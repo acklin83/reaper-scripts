@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
-<index version="1" name="Frank Acklin Scripts" commit="b076f3bf5682cf62168113cbb501cf8b1f4733e5">
+<index version="1" name="Frank Acklin Scripts" commit="9e6f0ae3c2717b508d683082201e9f24eb2a4ffd">
   <category name="RAPID">
     <reapack name="RAPID.lua" type="script" desc="RAPID - Recording Auto-Placement &amp; Intelligent Dynamics">
       <version name="2.4" author="Frank Acklin" time="2026-02-03T17:42:24Z">
@@ -1953,6 +1953,24 @@ Bug fixes:
         <source platform="linux64" file="reaper_rea-sixty.so">https://github.com/acklin83/Rea-Sixty/releases/download/v0.10.1/reaper_rea-sixty.so</source>
         <source platform="linux64" file="libusb-1.0.so.0">https://github.com/acklin83/Rea-Sixty/releases/download/v0.10.1/libusb-1.0.so.0</source>
         <source platform="linux64" file="libhidapi-hidraw.so.0">https://github.com/acklin83/Rea-Sixty/releases/download/v0.10.1/libhidapi-hidraw.so.0</source>
+      </version>
+      <version name="0.10.2" author="Frank Acklin" time="2026-12-22T15:31:24Z">
+        <changelog><![CDATA[- Codename: Flip of Faith
+- On the UF1, FLIP in the Plugin view puts one of the page's four parameters on the fader, and FX Learn can build steps for a parameter the plug-in reports as stepless.
+- UF1 Plugin view, FLIP: the fader takes one of the page's four parameters, the first one to start with. With FLIP on, ◄ ► pick which one (it has a `>` before its name), and 5-8 steps to the next page, wrapping round. With FLIP off, ◄ ► page and 5-8 does nothing, as before. A switch-type parameter stays off the fader, and FLIP is then the plain Pan swap. As the Extender, FLIP still takes the focused parameter and ◄ ► still page.
+- FX Learn: a parameter the plug-in reports as stepless (a filter slope, for example) can now go into a UF1 soft-key push cycle, a UF8 V-Pot step cycle or a UC1 button cycle. With the plug-in open, pick it under + Add step, set the value in the plug-in's window and click Add current value, once per value. These steps have an x to remove them.]]></changelog>
+        <source platform="darwin-arm64" file="reaper_rea-sixty.dylib">https://github.com/acklin83/Rea-Sixty/releases/download/v0.10.2/reaper_rea-sixty.dylib</source>
+        <source platform="darwin-arm64" file="libusb-1.0.0.dylib">https://github.com/acklin83/Rea-Sixty/releases/download/v0.10.2/libusb-1.0.0.dylib</source>
+        <source platform="darwin-arm64" file="libhidapi.0.dylib">https://github.com/acklin83/Rea-Sixty/releases/download/v0.10.2/libhidapi.0.dylib</source>
+        <source platform="darwin64" file="reaper_rea-sixty-x86_64.dylib">https://github.com/acklin83/Rea-Sixty/releases/download/v0.10.2/reaper_rea-sixty-x86_64.dylib</source>
+        <source platform="darwin64" file="libusb-1.0.0-x86_64.dylib">https://github.com/acklin83/Rea-Sixty/releases/download/v0.10.2/libusb-1.0.0-x86_64.dylib</source>
+        <source platform="darwin64" file="libhidapi.0-x86_64.dylib">https://github.com/acklin83/Rea-Sixty/releases/download/v0.10.2/libhidapi.0-x86_64.dylib</source>
+        <source platform="win64" file="reaper_rea-sixty.dll">https://github.com/acklin83/Rea-Sixty/releases/download/v0.10.2/reaper_rea-sixty.dll</source>
+        <source platform="win64" file="libusb-1.0.dll">https://github.com/acklin83/Rea-Sixty/releases/download/v0.10.2/libusb-1.0.dll</source>
+        <source platform="win64" file="hidapi.dll">https://github.com/acklin83/Rea-Sixty/releases/download/v0.10.2/hidapi.dll</source>
+        <source platform="linux64" file="reaper_rea-sixty.so">https://github.com/acklin83/Rea-Sixty/releases/download/v0.10.2/reaper_rea-sixty.so</source>
+        <source platform="linux64" file="libusb-1.0.so.0">https://github.com/acklin83/Rea-Sixty/releases/download/v0.10.2/libusb-1.0.so.0</source>
+        <source platform="linux64" file="libhidapi-hidraw.so.0">https://github.com/acklin83/Rea-Sixty/releases/download/v0.10.2/libhidapi-hidraw.so.0</source>
       </version>
     </reapack>
   </category>
