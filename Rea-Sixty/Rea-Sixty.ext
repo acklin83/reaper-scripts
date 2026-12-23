@@ -1,11 +1,12 @@
 @description Rea-Sixty
 @author Frank Acklin
-@version 0.10.2
+@version 0.10.3
 @changelog
-  - Codename: Flip of Faith
-  - On the UF1, FLIP in the Plugin view puts one of the page's four parameters on the fader, and FX Learn can build steps for a parameter the plug-in reports as stepless.
-  - UF1 Plugin view, FLIP: the fader takes one of the page's four parameters, the first one to start with. With FLIP on, ◄ ► pick which one (it has a `>` before its name), and 5-8 steps to the next page, wrapping round. With FLIP off, ◄ ► page and 5-8 does nothing, as before. A switch-type parameter stays off the fader, and FLIP is then the plain Pan swap. As the Extender, FLIP still takes the focused parameter and ◄ ► still page.
-  - FX Learn: a parameter the plug-in reports as stepless (a filter slope, for example) can now go into a UF1 soft-key push cycle, a UF8 V-Pot step cycle or a UC1 button cycle. With the plug-in open, pick it under + Add step, set the value in the plug-in's window and click Add current value, once per value. These steps have an x to remove them.
+  - Codename: Total Recall
+  - FX Learn gets Undo and Redo, and Unbind all for the UF8 and the UC1.
+  - FX Learn: Undo and Redo, at the end of the Mockup row, take back the last change and put it back again, on any map and any surface. A drag, a slider, Copy from Normal, Unbind all, deleting a map or an import is one step each, up to 30 steps since REAPER started. Cmd+Z stays REAPER's own undo. Undoing a Delete brings the map back, but a favourite slot the Delete cleared stays empty.
+  - FX Learn, UF8: Unbind all next to the Fader Bank buttons empties the UF8 layer of the map on both fader banks: bindings, labels and colours. The layer stays on.
+  - FX Learn, UC1: Unbind all on the Layer row empties the layer that is open. On Normal each control goes with its Option, Control and Ctrl+Opt layers, as Clear binding does for one control.
 @provides
   [darwin-arm64] reaper_rea-sixty.dylib https://github.com/acklin83/Rea-Sixty/releases/download/v$version/$path
   [darwin-arm64] libusb-1.0.0.dylib https://github.com/acklin83/Rea-Sixty/releases/download/v$version/$path
