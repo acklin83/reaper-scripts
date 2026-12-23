@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
-<index version="1" name="Frank Acklin Scripts" commit="9e6f0ae3c2717b508d683082201e9f24eb2a4ffd">
+<index version="1" name="Frank Acklin Scripts" commit="094541a92bc012ee856da388cfb9edfdc917e5c9">
   <category name="RAPID">
     <reapack name="RAPID.lua" type="script" desc="RAPID - Recording Auto-Placement &amp; Intelligent Dynamics">
       <version name="2.4" author="Frank Acklin" time="2026-02-03T17:42:24Z">
@@ -1971,6 +1971,25 @@ Bug fixes:
         <source platform="linux64" file="reaper_rea-sixty.so">https://github.com/acklin83/Rea-Sixty/releases/download/v0.10.2/reaper_rea-sixty.so</source>
         <source platform="linux64" file="libusb-1.0.so.0">https://github.com/acklin83/Rea-Sixty/releases/download/v0.10.2/libusb-1.0.so.0</source>
         <source platform="linux64" file="libhidapi-hidraw.so.0">https://github.com/acklin83/Rea-Sixty/releases/download/v0.10.2/libhidapi-hidraw.so.0</source>
+      </version>
+      <version name="0.10.3" author="Frank Acklin" time="2026-12-23T12:08:35Z">
+        <changelog><![CDATA[- Codename: Total Recall
+- FX Learn gets Undo and Redo, and Unbind all for the UF8 and the UC1.
+- FX Learn: Undo and Redo, at the end of the Mockup row, take back the last change and put it back again, on any map and any surface. A drag, a slider, Copy from Normal, Unbind all, deleting a map or an import is one step each, up to 30 steps since REAPER started. Cmd+Z stays REAPER's own undo. Undoing a Delete brings the map back, but a favourite slot the Delete cleared stays empty.
+- FX Learn, UF8: Unbind all next to the Fader Bank buttons empties the UF8 layer of the map on both fader banks: bindings, labels and colours. The layer stays on.
+- FX Learn, UC1: Unbind all on the Layer row empties the layer that is open. On Normal each control goes with its Option, Control and Ctrl+Opt layers, as Clear binding does for one control.]]></changelog>
+        <source platform="darwin-arm64" file="reaper_rea-sixty.dylib">https://github.com/acklin83/Rea-Sixty/releases/download/v0.10.3/reaper_rea-sixty.dylib</source>
+        <source platform="darwin-arm64" file="libusb-1.0.0.dylib">https://github.com/acklin83/Rea-Sixty/releases/download/v0.10.3/libusb-1.0.0.dylib</source>
+        <source platform="darwin-arm64" file="libhidapi.0.dylib">https://github.com/acklin83/Rea-Sixty/releases/download/v0.10.3/libhidapi.0.dylib</source>
+        <source platform="darwin64" file="reaper_rea-sixty-x86_64.dylib">https://github.com/acklin83/Rea-Sixty/releases/download/v0.10.3/reaper_rea-sixty-x86_64.dylib</source>
+        <source platform="darwin64" file="libusb-1.0.0-x86_64.dylib">https://github.com/acklin83/Rea-Sixty/releases/download/v0.10.3/libusb-1.0.0-x86_64.dylib</source>
+        <source platform="darwin64" file="libhidapi.0-x86_64.dylib">https://github.com/acklin83/Rea-Sixty/releases/download/v0.10.3/libhidapi.0-x86_64.dylib</source>
+        <source platform="win64" file="reaper_rea-sixty.dll">https://github.com/acklin83/Rea-Sixty/releases/download/v0.10.3/reaper_rea-sixty.dll</source>
+        <source platform="win64" file="libusb-1.0.dll">https://github.com/acklin83/Rea-Sixty/releases/download/v0.10.3/libusb-1.0.dll</source>
+        <source platform="win64" file="hidapi.dll">https://github.com/acklin83/Rea-Sixty/releases/download/v0.10.3/hidapi.dll</source>
+        <source platform="linux64" file="reaper_rea-sixty.so">https://github.com/acklin83/Rea-Sixty/releases/download/v0.10.3/reaper_rea-sixty.so</source>
+        <source platform="linux64" file="libusb-1.0.so.0">https://github.com/acklin83/Rea-Sixty/releases/download/v0.10.3/libusb-1.0.so.0</source>
+        <source platform="linux64" file="libhidapi-hidraw.so.0">https://github.com/acklin83/Rea-Sixty/releases/download/v0.10.3/libhidapi-hidraw.so.0</source>
       </version>
     </reapack>
   </category>
